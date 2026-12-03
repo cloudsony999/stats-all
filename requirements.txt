@@ -1,0 +1,4 @@
+notebook
+seaborn
+pandas
+matplotlib
